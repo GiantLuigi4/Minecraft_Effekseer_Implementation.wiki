@@ -22,3 +22,9 @@ Here's a breakdown of the `.efk.json`:
 	* The more `"sprites"` (in the editor/viewer, sprites, models, etc) you have, the higher you want this number, but keep in mind, the more sprites you have rendering the more it lags
 	* Highest I've personally tried is 10000, which drops me from ~1k fps to ~200
 * Finally, there's `"srgb"`, which I have no idea what that does
+
+If you wind up forgetting your texture paths which you used for the model, don't worry, you can't open it in notepad and find the texture names
+
+Only thing is, they'll have spaces between each character
+
+![Screenshot of notepad](https://cdn.discordapp.com/attachments/732731816250834965/840335442779701258/unknown.png)
