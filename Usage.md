@@ -1,6 +1,6 @@
 # Gradle
 
-## Fabric
+### Fabric
 ```gradle
 repositories {
     ...
@@ -14,7 +14,7 @@ dependencies {
 }
 ```
 
-## Forge
+### Forge
 ```gradle
 buildscript {
     repositories {
@@ -40,6 +40,7 @@ dependencies {
 
 # API
 
+### Client
 Client side, the usage is exactly the same on both loaders:
 ```java
 		Effek effek = Effeks.get("mc_effekseer_impl:example");
@@ -52,6 +53,7 @@ This would create an emitter of the example effect which comes packaged in the a
 
 Yep, it's that easy
 
+### Server
 On server however, it varies depending on mod loader, and you'll likely want a packet to tell the server to respawn the particles when the resource manager reloads via making a check for if the Effek is null, storing it to a field, then waiting until the Effek is no longer null, then sending a packet
 
 Anyway, to send a Effek spawn packet, all you need to do is this:
