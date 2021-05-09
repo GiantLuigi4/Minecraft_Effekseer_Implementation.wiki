@@ -1,4 +1,44 @@
-TODO: gradle
+# Gradle
+
+## Fabric
+```gradle
+repositories {
+    ...
+    maven { url "https://www.cursemaven.com" }
+    ...
+}
+dependencies {
+    ...
+    modImplementation 'curse.maven:mei-479584:3301016'
+    ...
+}
+```
+
+## Forge
+```gradle
+buildscript {
+    repositories {
+        ...
+        maven { url "https://plugins.gradle.org/m2/" }
+        ...
+    }
+    dependencies {
+        ...
+        classpath "com.wynprice.cursemaven:CurseMaven:2.1.4"
+        ...
+    }
+}
+...
+apply plugin: "com.wynprice.cursemaven"
+...
+dependencies {
+    ...
+    implementation fg.deobf('curse.maven:mei-479584:3301016')
+    ...
+}
+```
+
+# API
 
 Client side, the usage is exactly the same on both loaders:
 ```java
